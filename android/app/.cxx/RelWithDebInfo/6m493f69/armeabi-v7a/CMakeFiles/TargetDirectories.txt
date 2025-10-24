@@ -1,0 +1,2 @@
+C:/development/Fahad Workspace/CGT/CGT_Aesthetics/android/app/.cxx/RelWithDebInfo/6m493f69/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/development/Fahad Workspace/CGT/CGT_Aesthetics/android/app/.cxx/RelWithDebInfo/6m493f69/armeabi-v7a/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "957923321068",
+    "project_id": "cgt-aesthetics-d4f6d",
+    "storage_bucket": "cgt-aesthetics-d4f6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957923321068:android:7e3d8cddeeeffd66a071c9",
+        "android_client_info": {
+          "package_name": "com.example.cgt_aesthetics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChryybskX8rk9-L1vOnVYWF6mzeyc7pNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957923321068:android:ec9819455edc2ba4a071c9",
+        "android_client_info": {
+          "package_name": "com.example.cgt_aesthetics.prod"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChryybskX8rk9-L1vOnVYWF6mzeyc7pNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
